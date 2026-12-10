@@ -56,6 +56,43 @@ In the settings you choose how many pages are remembered, the keyboard shortcut 
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 What's inside
+
+As of version **0.1.4**.
+
+### ↩️ Bringing tabs back
+
+- ⌨️ A **keyboard shortcut** restores the most recently closed tab at once, without any window. The default is **Ctrl+Shift+Y**.
+- 📋 **List in the toolbar window**: the most recently closed pages, each with number, site icon, title, address and time ("5 min ago", "2 h ago", "1 day(s) ago"). One click brings the page back.
+- 🪟 Whole **closed windows** are in the list too ("Window with 4 tab(s)").
+- 🧭 Where possible the tab comes back with its full session, i.e. with **history and scroll position**. If that is gone, the address is opened again.
+- 💾 Title and address of closed pages are remembered, so the list is still filled after **restarting Firefox**.
+
+### ⚙️ Settings
+
+| Setting | Choice |
+|---|---|
+| Number of remembered pages | **1 to 25**, default **5** |
+| Keyboard shortcut | freely selectable (must contain Ctrl or Alt), button "Reset to Ctrl+Shift+Y" |
+| Colour theme | **6 themes**: Dark, Light, Blue, Red, Green, Orange |
+| Remembered pages | "Delete remembered pages" |
+| Backup | Export and import number, theme and shortcut as a file |
+
+### 📋 Key facts
+
+| | |
+|---|---|
+| Browser | Firefox 140 or later, Firefox for Android 142 or later |
+| Interface | German |
+| Permissions | only sessions, tabs and its own storage |
+| Privacy | no data is sent anywhere, everything stays local in the browser |
+| Help | built-in guide |
+
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Requirements
 
 - Firefox

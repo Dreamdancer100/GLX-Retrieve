@@ -56,6 +56,43 @@ In den Einstellungen wählst du, wie viele Seiten gemerkt werden, das Tastenkür
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 Was steckt drin
+
+Stand: Version **0.1.4**.
+
+### ↩️ Zurückholen
+
+- ⌨️ **Tastenkürzel** holt den zuletzt geschlossenen Tab sofort zurück, ohne Fenster. Voreingestellt ist **Strg+Umschalt+Y**.
+- 📋 **Liste im Symbolleisten-Fenster**: die zuletzt geschlossenen Seiten, je mit Nummer, Seitensymbol, Titel, Adresse und Zeitangabe („vor 5 Min.“, „vor 2 Std.“, „vor 1 Tag(en)“). Ein Klick holt die Seite zurück.
+- 🪟 Auch ganze **geschlossene Fenster** stehen in der Liste („Fenster mit 4 Tab(s)“).
+- 🧭 Wenn möglich kommt der Tab mit seiner ganzen Sitzung zurück, also mit **Verlauf und Scrollposition**. Ist sie nicht mehr da, wird die Adresse neu geöffnet.
+- 💾 Titel und Adresse geschlossener Seiten werden gemerkt, damit die Liste auch nach einem **Neustart von Firefox** noch gefüllt ist.
+
+### ⚙️ Einstellungen
+
+| Einstellung | Auswahl |
+|---|---|
+| Anzahl gemerkter Seiten | **1 bis 25**, Standard **5** |
+| Tastenkürzel | frei wählbar (muss Strg oder Alt enthalten), Knopf „Auf Strg+Umschalt+Y zurücksetzen“ |
+| Farbdesign | **6 Designs**: Dark, Light, Blue, Red, Green, Orange |
+| Gemerkte Seiten | „Gemerkte Seiten löschen“ |
+| Sichern | Anzahl, Design und Tastenkürzel als Datei exportieren und importieren |
+
+### 📋 Eckdaten
+
+| | |
+|---|---|
+| Browser | Firefox ab 140, Firefox für Android ab 142 |
+| Oberfläche | Deutsch |
+| Berechtigungen | nur Sitzungen, Tabs und eigener Speicher |
+| Datenschutz | keine Datenübertragung, alles bleibt lokal im Browser |
+| Hilfe | eingebaute Anleitung |
+
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Systemanforderungen
 
 - Firefox
