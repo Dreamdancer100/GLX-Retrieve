@@ -99,9 +99,9 @@ As of version **0.1.4**.
 
 ---
 
-## 🧪 Trial & License
+## 🆓 Free
 
-Free of charge.
+Free of charge, no trial period and no licence to buy.
 
 ---
 
