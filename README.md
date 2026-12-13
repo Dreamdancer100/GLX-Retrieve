@@ -21,6 +21,15 @@
 
 ---
 
+## 📸 Screenshots
+
+<p align="center">
+<a href="screenshots/01.png"><img src="screenshots/01.png" width="49%" alt="Popup: recently closed pages" title="Popup: recently closed pages"></a>
+<a href="screenshots/02.png"><img src="screenshots/02.png" width="49%" alt="Settings" title="Settings"></a>
+<a href="screenshots/03.png"><img src="screenshots/03.png" width="49%" alt="Settings, more options" title="Settings, more options"></a>
+<a href="screenshots/04.png"><img src="screenshots/04.png" width="49%" alt="Guide" title="Guide"></a>
+</p>
+
 ## 📖 About GLX Retrieve
 
 ### Closed a tab by accident? Get it back

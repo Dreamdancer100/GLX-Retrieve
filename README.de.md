@@ -21,6 +21,15 @@
 
 ---
 
+## 📸 Bildschirmfotos
+
+<p align="center">
+<a href="screenshots/01.png"><img src="screenshots/01.png" width="49%" alt="Pop-up: zuletzt geschlossene Seiten" title="Pop-up: zuletzt geschlossene Seiten"></a>
+<a href="screenshots/02.png"><img src="screenshots/02.png" width="49%" alt="Einstellungen" title="Einstellungen"></a>
+<a href="screenshots/03.png"><img src="screenshots/03.png" width="49%" alt="Einstellungen, weitere Optionen" title="Einstellungen, weitere Optionen"></a>
+<a href="screenshots/04.png"><img src="screenshots/04.png" width="49%" alt="Anleitung" title="Anleitung"></a>
+</p>
+
 ## 📖 Über GLX Retrieve
 
 ### Tab aus Versehen geschlossen? Hol ihn zurück
